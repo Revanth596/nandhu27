@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andhra Pickles | Premium Homemade Non-Veg Pickles</title>
+    <meta name="description" content="Order premium homemade Andhra non-veg pickles with bold spice, fresh ingredients, and no preservatives.">
+    <meta property="og:title" content="Andhra Pickles">
+    <meta property="og:description" content="Authentic homemade Andhra pickles with chicken, mutton, prawn, and fish specialties.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <span class="brand-mark">AP</span>
+            <div>
+                <p class="eyebrow">Andhra Avakaya</p>
+                <h1>Non-Veg Pickles</h1>
+            </div>
+        </div>
+        <nav class="site-nav">
+            <a href="#story">Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#process">Process</a>
+            <a href="#payment" class="nav-cart-link">Cart <span id="nav-cart-count" class="nav-cart-count">0</span></a>
+            <a href="#payment">Payment</a>
+        </nav>
+        <a class="header-cta" href="https://wa.me/919573736035?text=Hi, I want to order Andhra Pickles">WhatsApp Order</a>
+    </header>
+
+    <main>
+        <section class="hero" id="top">
+            <video autoplay muted loop playsinline preload="metadata" class="hero-video" poster="Menu.jpeg">
+                <source src="Main-page.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <section class="hero-intro">
+            <p class="eyebrow">Traditional spice. Modern ordering.</p>
+            <h2>Homemade Andhra pickles with bold heat and real depth.</h2>
+            <p class="hero-copy">Freshly prepared non-veg specialties, hand-mixed masala, no preservatives, and direct ordering through WhatsApp for a fast, personal experience.</p>
+            <div class="hero-actions">
+                <a class="primary-btn" href="#menu">Explore Menu</a>
+                <button class="secondary-btn" type="button" data-open-modal="international-popup">International Orders</button>
+            </div>
+            <div class="hero-highlights">
+                <div>
+                    <strong>8</strong>
+                    <span>Signature varieties</span>
+                </div>
+                <div>
+                    <strong>0</strong>
+                    <span>Preservatives added</span>
+                </div>
+                <div>
+                    <strong>100%</strong>
+                    <span>Homemade batches</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero-promise">
+            <p class="panel-label">Today&apos;s kitchen promise</p>
+            <h3>Fresh batches with authentic Andhra flavor.</h3>
+            <ul class="promise-list">
+                <li>Prepared in small batches for better texture</li>
+                <li>Traditional spice blends balanced for rich taste</li>
+                <li>Quick ordering and payment support through WhatsApp</li>
+            </ul>
+            <a class="text-link promise-link" href="#payment">View UPI details</a>
+        </section>
+
+        <section class="story" id="story">
+            <div class="section-heading">
+                <p class="eyebrow">Why customers come back</p>
+                <h2>Built like a premium home kitchen, not a mass factory line.</h2>
+            </div>
+            <div class="story-grid">
+                <article class="story-card">
+                    <h3>Fresh ingredients first</h3>
+                    <p>We focus on quality cuts, clean handling, and vibrant spice blends so every jar tastes layered, not flat.</p>
+                </article>
+                <article class="story-card">
+                    <h3>Made for rice and comfort meals</h3>
+                    <p>These pickles are crafted to pair beautifully with hot rice, ghee, dosa, chapati, and travel meals.</p>
+                </article>
+                <article class="story-card">
+                    <h3>Simple ordering flow</h3>
+                    <p>Browse, choose your size, pay by UPI, and continue the order on WhatsApp with your screenshot or preferred delivery details.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu" id="menu">
+            <div class="section-heading menu-heading">
+                <div>
+                    <p class="eyebrow">Signature Menu</p>
+                    <h2>Pick your favorite batch</h2>
+                </div>
+                <div class="menu-tools">
+                    <input id="product-search" type="search" placeholder="Search pickle...">
+                    <select id="category-select" class="category-select" aria-label="Select product category" onchange="filterProducts(this.value)">
+                        <option value="all">All Categories</option>
+                        <option value="fish">Fish</option>
+                        <option value="chicken">Chicken</option>
+                        <option value="mutton">Mutton</option>
+                        <option value="seafood">Seafood</option>
+                    </select>
+                    <div class="filter-group">
+                        <button class="filter-chip active" type="button" data-filter="all" onclick="filterProducts('all')">All</button>
+                        <button class="filter-chip" type="button" data-filter="fish" onclick="filterProducts('fish')">Fish</button>
+                        <button class="filter-chip" type="button" data-filter="chicken" onclick="filterProducts('chicken')">Chicken</button>
+                        <button class="filter-chip" type="button" data-filter="mutton" onclick="filterProducts('mutton')">Mutton</button>
+                        <button class="filter-chip" type="button" data-filter="seafood" onclick="filterProducts('seafood')">Seafood</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="products">
+                <article class="product-card reveal" data-category="fish seafood" data-name="Apollo Fish Pickle" data-image="Apollo fish.jpeg" data-price="500g - Rs.300 | 1kg - Rs.550" data-price-500="300" data-price-1000="550" data-description="Boneless fish tossed in spicy Andhra masala with a rich, fiery finish.">
+                    <div class="product-media">
+                        <img src="Apollo fish.jpeg" alt="Apollo Fish Pickle" class="product-img" loading="lazy">
+                        <span class="product-badge">Best Seller</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Apollo Fish Pickle</h3>
+                        <p class="product-desc">Boneless fish, bold masala, deep Andhra heat.</p>
+                        <p class="product-price"><span>500g - Rs.300</span><span>1kg - Rs.550</span></p>
+                        <div class="product-purchase">
+                            <div class="size-options" role="radiogroup" aria-label="Select size for Apollo Fish Pickle">
+                                <label class="size-option">
+                                    <input type="radio" name="size-apollo-fish" value="500g" data-price="300" checked>
+                                    <span>500g - Rs.300</span>
+                                </label>
+                                <label class="size-option">
+                                    <input type="radio" name="size-apollo-fish" value="1kg" data-price="550">
+                                    <span>1kg - Rs.550</span>
+                                </label>
+                            </div>
+                            <input class="qty-input" type="number" min="1" value="1" aria-label="Quantity for Apollo Fish Pickle">
+                            <button class="secondary-btn small-btn add-cart-btn" type="button">Add to Cart</button>
+                        </div>
+                        <div class="product-actions">
+                            <button class="ghost-btn quick-view-btn" type="button">Quick View</button>
+                            <a href="https://wa.me/919573736035?text=Hi, I want Apollo Fish Pickle. Please share available sizes and delivery details." class="primary-btn small-btn">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal" data-category="chicken" data-name="Chicken Boneless Pickle" data-image="Chicken Boneless.jpeg" data-price="500g - Rs.280 | 1kg - Rs.500" data-price-500="280" data-price-1000="500" data-description="Soft boneless chicken packed with spice and oil balance for easy pairing with meals.">
+                    <div class="product-media">
+                        <img src="Chicken Boneless.jpeg" alt="Chicken Boneless Pickle" class="product-img" loading="lazy">
+                        <span class="product-badge">Customer Favorite</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Chicken Boneless Pickle</h3>
+                        <p class="product-desc">Tender, easy to serve, and full of masala.</p>
+                        <p class="product-price"><span>500g - Rs.280</span><span>1kg - Rs.500</span></p>
+                        <div class="product-purchase">
+                            <div class="size-options" role="radiogroup" aria-label="Select size for Chicken Boneless Pickle">
+                                <label class="size-option">
+                                    <input type="radio" name="size-chicken-boneless" value="500g" data-price="280" checked>
+                                    <span>500g - Rs.280</span>
+                                </label>
+                                <label class="size-option">
+                                    <input type="radio" name="size-chicken-boneless" value="1kg" data-price="500">
+                                    <span>1kg - Rs.500</span>
+                                </label>
+                            </div>
+                            <input class="qty-input" type="number" min="1" value="1" aria-label="Quantity for Chicken Boneless Pickle">
+                            <button class="secondary-btn small-btn add-cart-btn" type="button">Add to Cart</button>
+                        </div>
+                        <div class="product-actions">
+                            <button class="ghost-btn quick-view-btn" type="button">Quick View</button>
+                            <a href="https://wa.me/919573736035?text=Hi, I want Chicken Boneless Pickle. Please share available sizes and delivery details." class="primary-btn small-btn">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal" data-category="chicken" data-name="Chicken Keema Pickle" data-image="Chicken keema.jpeg" data-price="500g - Rs.250 | 1kg - Rs.450" data-price-500="250" data-price-1000="450" data-description="Fine chicken keema cooked with layered spice for a smooth, rich pickle texture.">
+                    <div class="product-media">
+                        <img src="Chicken keema.jpeg" alt="Chicken Keema Pickle" class="product-img" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3>Chicken Keema Pickle</h3>
+                        <p class="product-desc">Smooth keema texture with balanced Andhra spice.</p>
+                        <p class="product-price"><span>500g - Rs.250</span><span>1kg - Rs.450</span></p>
+                        <div class="product-purchase">
+                            <div class="size-options" role="radiogroup" aria-label="Select size for Chicken Keema Pickle">
+                                <label class="size-option">
+                                    <input type="radio" name="size-chicken-keema" value="500g" data-price="250" checked>
+                                    <span>500g - Rs.250</span>
+                                </label>
+                                <label class="size-option">
+                                    <input type="radio" name="size-chicken-keema" value="1kg" data-price="450">
+                                    <span>1kg - Rs.450</span>
+                                </label>
+                            </div>
+                            <input class="qty-input" type="number" min="1" value="1" aria-label="Quantity for Chicken Keema Pickle">
+                            <button class="secondary-btn small-btn add-cart-btn" type="button">Add to Cart</button>
+                        </div>
+                        <div class="product-actions">
+                            <button class="ghost-btn quick-view-btn" type="button">Quick View</button>
+                            <a href="https://wa.me/919573736035?text=Hi, I want Chicken Keema Pickle. Please share available sizes and delivery details." class="primary-btn small-btn">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal" data-category="chicken" data-name="Chicken Pickle" data-image="chicken.jpeg" data-price="500g - Rs.260 | 1kg - Rs.460" data-price-500="260" data-price-1000="460" data-description="Classic chicken pickle with a strong red chilli profile and satisfying traditional finish.">
+                    <div class="product-media">
+                        <img src="chicken.jpeg" alt="Chicken Pickle" class="product-img" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3>Chicken Pickle</h3>
+                        <p class="product-desc">A classic spicy jar for everyday Andhra cravings.</p>
+                        <p class="product-price"><span>500g - Rs.260</span><span>1kg - Rs.460</span></p>
+                        <div class="product-purchase">
+                            <div class="size-options" role="radiogroup" aria-label="Select size for Chicken Pickle">
+                                <label class="size-option">
+                                    <input type="radio" name="size-chicken" value="500g" data-price="260" checked>
+                                    <span>500g - Rs.260</span>
+                                </label>
+                                <label class="size-option">
+                                    <input type="radio" name="size-chicken" value="1kg" data-price="460">
+                                    <span>1kg - Rs.460</span>
+                                </label>
+                            </div>
+                            <input class="qty-input" type="number" min="1" value="1" aria-label="Quantity for Chicken Pickle">
+                            <button class="secondary-btn small-btn add-cart-btn" type="button">Add to Cart</button>
+                        </div>
+                        <div class="product-actions">
+                            <button class="ghost-btn quick-view-btn" type="button">Quick View</button>
+                            <a href="https://wa.me/919573736035?text=Hi, I want Chicken Pickle. Please share available sizes and delivery details." class="primary-btn small-btn">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal" data-category="mutton" data-name="Mutton Boneless Pickle" data-image="Mutton boneless.jpeg" data-price="500g - Rs.400 | 1kg - Rs.700" data-price-500="400" data-price-1000="700" data-description="Premium mutton pieces with deep masala absorption and rich Andhra-style intensity.">
+                    <div class="product-media">
+                        <img src="Mutton boneless.jpeg" alt="Mutton Boneless Pickle" class="product-img" loading="lazy">
+                        <span class="product-badge">Premium</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Mutton Boneless Pickle</h3>
+                        <p class="product-desc">Rich, meaty, and built for bold spice lovers.</p>
+                        <p class="product-price"><span>500g - Rs.400</span><span>1kg - Rs.700</span></p>
+                        <div class="product-purchase">
+                            <div class="size-options" role="radiogroup" aria-label="Select size for Mutton Boneless Pickle">
+                                <label class="size-option">
+                                    <input type="radio" name="size-mutton-boneless" value="500g" data-price="400" checked>
+                                    <span>500g - Rs.400</span>
+                                </label>
+                                <label class="size-option">
+                                    <input type="radio" name="size-mutton-boneless" value="1kg" data-price="700">
+                                    <span>1kg - Rs.700</span>
+                                </label>
+                            </div>
+                            <input class="qty-input" type="number" min="1" value="1" aria-label="Quantity for Mutton Boneless Pickle">
+                            <button class="secondary-btn small-btn add-cart-btn" type="button">Add to Cart</button>
+                        </div>
+                        <div class="product-actions">
+                            <button class="ghost-btn quick-view-btn" type="button">Quick View</button>
+                            <a href="https://wa.me/919573736035?text=Hi, I want Mutton Boneless Pickle. Please share available sizes and delivery details." class="primary-btn small-btn">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal" data-category="mutton" data-name="Mutton Keema Pickle" data-image="Mutton Keema.jpeg" data-price="500g - Rs.380 | 1kg - Rs.650" data-price-500="380" data-price-1000="650" data-description="Savory mutton keema with an aromatic masala profile and rich, spicy finish.">
+                    <div class="product-media">
+                        <img src="Mutton Keema.jpeg" alt="Mutton Keema Pickle" class="product-img" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3>Mutton Keema Pickle</h3>
+                        <p class="product-desc">Comforting keema texture with premium spice depth.</p>
+                        <p class="product-price"><span>500g - Rs.380</span><span>1kg - Rs.650</span></p>
+                        <div class="product-purchase">
+                            <div class="size-options" role="radiogroup" aria-label="Select size for Mutton Keema Pickle">
+                                <label class="size-option">
+                                    <input type="radio" name="size-mutton-keema" value="500g" data-price="380" checked>
+                                    <span>500g - Rs.380</span>
+                                </label>
+                                <label class="size-option">
+                                    <input type="radio" name="size-mutton-keema" value="1kg" data-price="650">
+                                    <span>1kg - Rs.650</span>
+                                </label>
+                            </div>
+                            <input class="qty-input" type="number" min="1" value="1" aria-label="Quantity for Mutton Keema Pickle">
+                            <button class="secondary-btn small-btn add-cart-btn" type="button">Add to Cart</button>
+                        </div>
+                        <div class="product-actions">
+                            <button class="ghost-btn quick-view-btn" type="button">Quick View</button>
+                            <a href="https://wa.me/919573736035?text=Hi, I want Mutton Keema Pickle. Please share available sizes and delivery details." class="primary-btn small-btn">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal" data-category="seafood" data-name="Prawn Pickle" data-image="Prawn Pickle.jpeg" data-price="500g - Rs.350 | 1kg - Rs.600" data-price-500="350" data-price-1000="600" data-description="Juicy prawns in spicy pickle masala with a savory, coastal-style finish.">
+                    <div class="product-media">
+                        <img src="Prawn Pickle.jpeg" alt="Prawn Pickle" class="product-img" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3>Prawn Pickle</h3>
+                        <p class="product-desc">Coastal flavor with punchy Andhra masala.</p>
+                        <p class="product-price"><span>500g - Rs.350</span><span>1kg - Rs.600</span></p>
+                        <div class="product-purchase">
+                            <div class="size-options" role="radiogroup" aria-label="Select size for Prawn Pickle">
+                                <label class="size-option">
+                                    <input type="radio" name="size-prawn" value="500g" data-price="350" checked>
+                                    <span>500g - Rs.350</span>
+                                </label>
+                                <label class="size-option">
+                                    <input type="radio" name="size-prawn" value="1kg" data-price="600">
+                                    <span>1kg - Rs.600</span>
+                                </label>
+                            </div>
+                            <input class="qty-input" type="number" min="1" value="1" aria-label="Quantity for Prawn Pickle">
+                            <button class="secondary-btn small-btn add-cart-btn" type="button">Add to Cart</button>
+                        </div>
+                        <div class="product-actions">
+                            <button class="ghost-btn quick-view-btn" type="button">Quick View</button>
+                            <a href="https://wa.me/919573736035?text=Hi, I want Prawn Pickle. Please share available sizes and delivery details." class="primary-btn small-btn">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal" data-category="fish seafood" data-name="Tuna Fish Pickle" data-image="Tuna Fish Boneless.jpeg" data-price="500g - Rs.320 | 1kg - Rs.580" data-price-500="320" data-price-1000="580" data-description="Boneless tuna in a bright, spicy masala that pairs well with rice and lunch boxes.">
+                    <div class="product-media">
+                        <img src="Tuna Fish Boneless.jpeg" alt="Tuna Fish Pickle" class="product-img" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3>Tuna Fish Pickle</h3>
+                        <p class="product-desc">Boneless tuna with a clean, spicy finish.</p>
+                        <p class="product-price"><span>500g - Rs.320</span><span>1kg - Rs.580</span></p>
+                        <div class="product-purchase">
+                            <div class="size-options" role="radiogroup" aria-label="Select size for Tuna Fish Pickle">
+                                <label class="size-option">
+                                    <input type="radio" name="size-tuna-fish" value="500g" data-price="320" checked>
+                                    <span>500g - Rs.320</span>
+                                </label>
+                                <label class="size-option">
+                                    <input type="radio" name="size-tuna-fish" value="1kg" data-price="580">
+                                    <span>1kg - Rs.580</span>
+                                </label>
+                            </div>
+                            <input class="qty-input" type="number" min="1" value="1" aria-label="Quantity for Tuna Fish Pickle">
+                            <button class="secondary-btn small-btn add-cart-btn" type="button">Add to Cart</button>
+                        </div>
+                        <div class="product-actions">
+                            <button class="ghost-btn quick-view-btn" type="button">Quick View</button>
+                            <a href="https://wa.me/919573736035?text=Hi, I want Tuna Fish Pickle. Please share available sizes and delivery details." class="primary-btn small-btn">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <p id="empty-state" class="empty-state" hidden>No products match that search yet. Try a different keyword or filter.</p>
+        </section>
+
+        <section class="process" id="process">
+            <div class="section-heading">
+                <p class="eyebrow">Traditional Method</p>
+                <h2>How each batch comes together</h2>
+            </div>
+            <div class="process-grid">
+                <article class="process-step reveal">
+                    <span>01</span>
+                    <h3>Selection</h3>
+                    <p>We begin with fresh meat or seafood and carefully chosen spices.</p>
+                </article>
+                <article class="process-step reveal">
+                    <span>02</span>
+                    <h3>Cleaning</h3>
+                    <p>Every ingredient is thoroughly cleaned and handled with care before cooking.</p>
+                </article>
+                <article class="process-step reveal">
+                    <span>03</span>
+                    <h3>Spice Build</h3>
+                    <p>Andhra masala is mixed for heat, aroma, oil balance, and long-lasting flavor.</p>
+                </article>
+                <article class="process-step reveal">
+                    <span>04</span>
+                    <h3>Slow Finish</h3>
+                    <p>The batch is cooked and rested so the masala fully settles into the ingredients.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="reviews">
+            <div class="section-heading">
+                <p class="eyebrow">Customer Love</p>
+                <h2>What people enjoy most</h2>
+            </div>
+            <div class="review-grid">
+                <article class="review-card reveal">
+                    <p>&quot;The chicken boneless pickle tasted homemade in the best way. The spice hits well, but the flavor stays balanced.&quot;</p>
+                    <span>Regular customer</span>
+                </article>
+                <article class="review-card reveal">
+                    <p>&quot;The packaging and ordering flow felt personal and simple. The prawn pickle was especially good with hot rice.&quot;</p>
+                    <span>Weekend order</span>
+                </article>
+                <article class="review-card reveal">
+                    <p>&quot;Mutton boneless felt premium and worth it. You can tell the masala was not rushed.&quot;</p>
+                    <span>Family order</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="payment" id="payment">
+            <div class="section-heading">
+                <p class="eyebrow">Fast Checkout</p>
+                <h2>UPI payment and order confirmation</h2>
+            </div>
+            <div class="payment-layout">
+                <div class="payment-card cart-card">
+                    <p class="payment-title">Step 1</p>
+                    <h3>Your order cart</h3>
+                    <p>Select items from the menu, then confirm payment with the exact order summary below.</p>
+                    <div id="cart-items" class="cart-items">
+                        <p class="cart-empty">Your cart is empty. Add products from the menu above.</p>
+                    </div>
+                    <div class="cart-total-box">
+                        <span>Total</span>
+                        <strong id="cart-total">Rs.0</strong>
+                    </div>
+                    <div class="step-actions">
+                        <button id="proceed-step-1" class="primary-btn" type="button">Proceed to Step 2</button>
+                    </div>
+                </div>
+                <div class="payment-card billing-card" id="step-2" hidden>
+                    <p class="payment-title">Step 2</p>
+                    <h3>Billing details</h3>
+                    <p>Fill in your delivery and contact details so the WhatsApp confirmation includes everything needed.</p>
+                    <form id="billing-form" class="billing-form">
+                        <div class="billing-grid">
+                            <label class="field">
+                                <span>First name *</span>
+                                <input id="first-name" name="firstName" type="text" required>
+                            </label>
+                            <label class="field">
+                                <span>Last name *</span>
+                                <input id="last-name" name="lastName" type="text" required>
+                            </label>
+                            <label class="field field-full">
+                                <span>Country / Region *</span>
+                                <input id="country" name="country" type="text" value="India" required>
+                            </label>
+                            <label class="field field-full">
+                                <span>Street address *</span>
+                                <input id="street-address" name="streetAddress" type="text" placeholder="House number and street name" required>
+                            </label>
+                            <label class="field field-full">
+                                <span>Apartment, suite, unit, etc. (optional)</span>
+                                <input id="apartment" name="apartment" type="text" placeholder="Apartment, suite, unit, etc. (optional)">
+                            </label>
+                            <label class="field">
+                                <span>Town / City *</span>
+                                <input id="city" name="city" type="text" required>
+                            </label>
+                            <label class="field">
+                                <span>State *</span>
+                                <input id="state" name="state" type="text" required>
+                            </label>
+                            <label class="field">
+                                <span>PIN Code *</span>
+                                <input id="pin-code" name="pinCode" type="text" required>
+                            </label>
+                            <label class="field">
+                                <span>Phone *</span>
+                                <input id="phone" name="phone" type="tel" required>
+                            </label>
+                            <label class="field field-full">
+                                <span>Email address *</span>
+                                <input id="email" name="email" type="email" required>
+                            </label>
+                            <label class="field field-full">
+                                <span>Order notes (optional)</span>
+                                <textarea id="order-notes" name="orderNotes" rows="4" placeholder="Notes about your order, e.g. special notes for delivery."></textarea>
+                            </label>
+                        </div>
+                    </form>
+                    <div class="step-actions">
+                        <button id="proceed-step-2" class="primary-btn" type="button">Proceed to Step 3</button>
+                    </div>
+                </div>
+                <div class="payment-card payment-card-clean" id="step-3" hidden>
+                    <p class="payment-title">Step 3</p>
+                    <h3>Scan and pay</h3>
+                    <p>Complete your payment with any UPI app using the QR code or UPI ID below.</p>
+                    <div class="payment-step-clean">
+                        <img src="Scanner.jpeg" alt="UPI QR code for Andhra Pickles" class="qr" loading="lazy">
+                        <div class="payment-step-copy">
+                            <div class="upi-box payment-upi-box">
+                                <span>UPI ID</span>
+                                <strong>BHARATPE09917063625@yesbankltd</strong>
+                            </div>
+                            <div class="payment-note-box">
+                                <p class="payment-note-title">Quick checklist</p>
+                                <ul class="payment-note-list">
+                                    <li>Check your cart total before paying</li>
+                                    <li>Use the same phone number you want for delivery updates</li>
+                                    <li>Keep the payment screenshot ready for Step 4</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-actions">
+                        <button id="proceed-step-3" class="primary-btn" type="button">Proceed to Step 4</button>
+                    </div>
+                </div>
+                <div class="payment-card" id="step-4" hidden>
+                    <p class="payment-title">Step 4</p>
+                    <h3>Send your screenshot</h3>
+                    <p>After payment, send the screenshot, cart summary, and billing details through WhatsApp so delivery can be confirmed quickly.</p>
+                    <div class="upi-box">
+                        <span>UPI ID</span>
+                        <strong id="upi-id">BHARATPE09917063625@yesbankltd</strong>
+                    </div>
+                    <div class="payment-actions">
+                        <button id="copy-upi-btn" class="secondary-btn" type="button">Copy UPI ID</button>
+                        <a id="send-order-btn" class="primary-btn" href="https://wa.me/919573736035?text=Hi, I have completed payment for my Andhra Pickles order. Sharing screenshot here.">Send on WhatsApp</a>
+                    </div>
+                    <div class="step-actions">
+                        <button id="finish-order-btn" class="secondary-btn" type="button">Finish Order</button>
+                    </div>
+                    <p id="copy-status" class="copy-status" aria-live="polite"></p>
+                    <p id="billing-status" class="copy-status" aria-live="polite"></p>
+                </div>
+                <div id="thank-you-card" class="payment-card thank-you-card" hidden>
+                    <p class="payment-title">Final</p>
+                    <h3>Thank you. Your order is placed.</h3>
+                    <p>We have your cart details and billing information. Please keep your WhatsApp chat open for payment screenshot confirmation and delivery updates.</p>
+                    <a class="primary-btn" href="#top">Back to Top</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="section-heading">
+                <p class="eyebrow">Quick Answers</p>
+                <h2>Helpful order details</h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item reveal">
+                    <summary>Do you make fresh batches regularly?</summary>
+                    <p>Yes. The site is designed around homemade batch-style preparation rather than bulk factory production.</p>
+                </details>
+                <details class="faq-item reveal">
+                    <summary>How should I place my final order?</summary>
+                    <p>Choose your item, pay through UPI if requested, and confirm the order directly on WhatsApp with quantity, size, and address.</p>
+                </details>
+                <details class="faq-item reveal">
+                    <summary>Can I order from outside India?</summary>
+                    <p>Yes. Use the international order button and continue the discussion through WhatsApp for shipping details.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Andhra Pickles</p>
+        <span>Authentic homemade flavor, crafted for bold spice lovers.</span>
+    </footer>
+
+    <button class="floating-whatsapp" type="button" data-open-modal="international-popup">International Orders</button>
+
+    <div id="international-popup" class="modal" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-panel">
+            <button class="modal-close" type="button" data-close-modal aria-label="Close popup">&times;</button>
+            <p class="eyebrow">Worldwide Support</p>
+            <h3>International orders are handled personally on WhatsApp.</h3>
+            <p>Message with your country, preferred products, and quantity. Delivery guidance can then be shared directly.</p>
+            <a class="primary-btn" href="https://wa.me/919573736035?text=Hi, I want Andhra Pickles for international delivery. Please share shipping details.">Start WhatsApp Chat</a>
+        </div>
+    </div>
+
+    <div id="product-modal" class="modal" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-panel product-modal-panel">
+            <button class="modal-close" type="button" data-close-modal aria-label="Close product details">&times;</button>
+            <img id="modal-image" src="" alt="" class="modal-image">
+            <div class="modal-copy">
+                <p class="eyebrow">Quick View</p>
+                <h3 id="modal-title"></h3>
+                <p id="modal-description"></p>
+                <p id="modal-price" class="modal-price"></p>
+                <a id="modal-order-link" class="primary-btn" href="#">Order on WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
